@@ -10,7 +10,7 @@ def target_encoding(categories: list, targets: list) -> list:
         if categories[i] in dict:
             prev_sum, prev_count = dict[categories[i]]
         dict[categories[i]] = (prev_sum + targets[i], + prev_count + 1)
-    print(dict)
+    #print(dict)
     ret = []
     for category in categories:
         sum, count = dict[category]
